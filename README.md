@@ -14,7 +14,10 @@ The objective of this report is to draw insights from a 9-day dataset across var
 {Google Colaboratory, Github Account }
 ## Support and contact details
 {For more information on the project contact the author on [tedsam10@gmail.com] .}
-### LicenseMIT License
+### License
+
+MIT; see [LICENSE](./LICENSE)
+
+---
 
 Copyright (c) [2020] [Ted Askoye Samuel]
-
